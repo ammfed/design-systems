@@ -16,6 +16,7 @@ Each system is self-contained: a `README.md` explaining its intent and rules, a 
 
 ## Also here
 
+- [Glossary](GLOSSARY.md) — terms used across the design systems and their source files.
 - [`patterns/ux-patterns.md`](patterns/ux-patterns.md) — general UX patterns observed while studying comparable public dashboards, written as reusable patterns with no product or vendor names attached.
 - [`decision-cards/`](decision-cards/) — a review-page format for presenting visual decisions one at a time, with a live visual preview per option.
 - [`visual-preferences.md`](visual-preferences.md) — the standing visual, screen-flow and writing principles all the systems and the decision-card format are built to.
